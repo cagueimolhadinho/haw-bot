@@ -12,7 +12,7 @@ client.on("ready", () => {
   console.log("BOT LIGADO 🔥");
 });
 client.on("guildMemberAdd", async (member) => {
-  const cargo = member.guild.roles.cache.get("1490578859895033967");
+  const cargo = member.guild.roles.cache.get("1490609506344898582");
   if (cargo) {
     await member.roles.add(cargo);
   }
