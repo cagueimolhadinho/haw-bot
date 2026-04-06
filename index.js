@@ -11,6 +11,10 @@ const client = new Client({
 const TOKEN = process.env.TOKEN;
 const WEBHOOK = process.env.WEBHOOK;
 
+client.on("ready", () => {
+  console.log("BOT LIGADO PORRA 🔥");
+});
+
 client.on("guildMemberAdd", async (member) => {
   await axios.post(WEBHOOK, {
     username: "Sistema",
