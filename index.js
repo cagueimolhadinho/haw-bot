@@ -17,9 +17,18 @@ client.on("ready", () => {
 
 client.on("guildMemberAdd", async (member) => {
   await axios.post(WEBHOOK, {
-    username: "Sistema",
-    avatar_url: "https://i.imgur.com/4M34hi2.png",
-    content: `🔥 Bem-vindo ${member.user.username}!`
+    username: "haw",
+    avatar_url: "https://i.ibb.co/3mxnpYC3/aw.jpg",
+    content: `Bem-Vindo! <@${member.user.id}>
+É um prazer ter você aqui no servidor!
+
+:cruz: | Informações
+As informações importantes sobre o servidor e os chats
+estão disponíveis logo abaixo no rodapé.
+
+:cruz: | Leia as Regras!
+Para termos uma boa comunidade, pedimos que leiam e
+respeitem as regras ・regras`
   });
 });
 
