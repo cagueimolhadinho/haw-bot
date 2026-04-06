@@ -26,7 +26,7 @@ As informações importantes sobre o servidor e os chats
 estão disponíveis logo abaixo no rodapé.
 <a:cruz:1490610128045740072> | Leia as Regras!
 Para termos uma boa comunidade, pedimos que leiam e
-respeitem as regras
+respeitem as regras`
   });
 });
 client.login(TOKEN);
