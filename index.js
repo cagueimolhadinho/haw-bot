@@ -21,13 +21,12 @@ client.on("guildMemberAdd", async (member) => {
     avatar_url: "https://i.ibb.co/3mxnpYC3/aw.jpg",
     content: `Bem-Vindo! <@${member.user.id}>
 É um prazer ter você aqui no servidor!
-<a:cruz:1490569350464274654> | Informações
+<a:cruz:1490610128045740072> | Informações
 As informações importantes sobre o servidor e os chats
 estão disponíveis logo abaixo no rodapé.
-<a:cruz:1490569350464274654> | Leia as Regras!
+<a:cruz:1490610128045740072> | Leia as Regras!
 Para termos uma boa comunidade, pedimos que leiam e
 respeitem as regras
-<#1490565834634952729>`
   });
 });
 client.login(TOKEN);
