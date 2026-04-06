@@ -12,7 +12,7 @@ const TOKEN = process.env.TOKEN;
 const WEBHOOK = process.env.WEBHOOK;
 
 client.on("ready", () => {
-  console.log("BOT LIGADO PORRA 🔥");
+  console.log("BOT LIGADO 🔥");
 });
 
 client.on("guildMemberAdd", async (member) => {
